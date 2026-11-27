@@ -1,0 +1,8 @@
+sounddevice
+soundfile
+numpy
+faster-whisper
+google-antigravity
+nvidia-cublas-cu12
+nvidia-cudnn-cu12
+python-dotenv

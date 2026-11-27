@@ -1,0 +1,27 @@
+# Entornos virtuales y Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Secretos y configuración local
+.env
+*.env
+*secret*
+
+# Audios, resúmenes y logs locales
+*.wav
+*.mp3
+*.log
+pendientes/
+procesados/
+resumenes/
+err.txt
+out.txt
+test_err.txt
+test_out.txt
+*.png
+
+# IDEs
+.vscode/
+.idea/
